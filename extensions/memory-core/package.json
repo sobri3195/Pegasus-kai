@@ -1,0 +1,17 @@
+﻿{
+  "name": "@Pegasus-kai/memory-core",
+  "version": "2026.1.30",
+  "description": "Pegasus-kai core memory search plugin",
+  "type": "module",
+  "devDependencies": {
+    "Pegasus-kai": "workspace:*"
+  },
+  "peerDependencies": {
+    "Pegasus-kai": ">=2026.1.26"
+  },
+  "Pegasus-kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

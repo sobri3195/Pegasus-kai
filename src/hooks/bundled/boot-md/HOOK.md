@@ -1,0 +1,19 @@
+﻿---
+name: boot-md
+description: "Run BOOT.md on gateway startup"
+homepage: https://docs.Pegasus-kai.ai/hooks#boot-md
+metadata:
+  {
+    "Pegasus-kai":
+      {
+        "emoji": "ðŸš€",
+        "events": ["gateway:startup"],
+        "requires": { "config": ["workspace.dir"] },
+        "install": [{ "id": "bundled", "kind": "bundled", "label": "Bundled with Pegasus-kai" }],
+      },
+  }
+---
+
+# Boot Checklist Hook
+
+Runs `BOOT.md` every time the gateway starts, if the file exists in the workspace.

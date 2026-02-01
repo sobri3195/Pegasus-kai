@@ -1,0 +1,14 @@
+﻿{
+  "name": "@Pegasus-kai/lobster",
+  "version": "2026.1.30",
+  "description": "Lobster workflow tool plugin (typed pipelines + resumable approvals)",
+  "type": "module",
+  "devDependencies": {
+    "Pegasus-kai": "workspace:*"
+  },
+  "Pegasus-kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

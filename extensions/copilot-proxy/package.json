@@ -1,0 +1,14 @@
+﻿{
+  "name": "@Pegasus-kai/copilot-proxy",
+  "version": "2026.1.30",
+  "description": "Pegasus-kai Copilot Proxy provider plugin",
+  "type": "module",
+  "devDependencies": {
+    "Pegasus-kai": "workspace:*"
+  },
+  "Pegasus-kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+﻿{
+  "name": "@Pegasus-kai/mattermost",
+  "version": "2026.1.30",
+  "description": "Pegasus-kai Mattermost channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "Pegasus-kai": "workspace:*"
+  },
+  "Pegasus-kai": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "mattermost",
+      "label": "Mattermost",
+      "selectionLabel": "Mattermost (plugin)",
+      "docsPath": "/channels/mattermost",
+      "docsLabel": "mattermost",
+      "blurb": "self-hosted Slack-style chat; install the plugin to enable.",
+      "order": 65
+    },
+    "install": {
+      "npmSpec": "@Pegasus-kai/mattermost",
+      "localPath": "extensions/mattermost",
+      "defaultChoice": "npm"
+    }
+  }
+}

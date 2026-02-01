@@ -1,0 +1,36 @@
+﻿{
+  "name": "@Pegasus-kai/zalouser",
+  "version": "2026.1.30",
+  "description": "Pegasus-kai Zalo Personal Account plugin via zca-cli",
+  "type": "module",
+  "dependencies": {
+    "@sinclair/typebox": "0.34.48",
+    "Pegasus-kai": "workspace:*"
+  },
+  "devDependencies": {
+    "Pegasus-kai": "workspace:*"
+  },
+  "Pegasus-kai": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "zalouser",
+      "label": "Zalo Personal",
+      "selectionLabel": "Zalo (Personal Account)",
+      "docsPath": "/channels/zalouser",
+      "docsLabel": "zalouser",
+      "blurb": "Zalo personal account via QR code login.",
+      "aliases": [
+        "zlu"
+      ],
+      "order": 85,
+      "quickstartAllowFrom": true
+    },
+    "install": {
+      "npmSpec": "@Pegasus-kai/zalouser",
+      "localPath": "extensions/zalouser",
+      "defaultChoice": "npm"
+    }
+  }
+}

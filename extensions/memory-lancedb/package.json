@@ -1,0 +1,19 @@
+﻿{
+  "name": "@Pegasus-kai/memory-lancedb",
+  "version": "2026.1.30",
+  "description": "Pegasus-kai LanceDB-backed long-term memory plugin with auto-recall/capture",
+  "type": "module",
+  "dependencies": {
+    "@lancedb/lancedb": "^0.23.0",
+    "@sinclair/typebox": "0.34.48",
+    "openai": "^6.17.0"
+  },
+  "devDependencies": {
+    "Pegasus-kai": "workspace:*"
+  },
+  "Pegasus-kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
